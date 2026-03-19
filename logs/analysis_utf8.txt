@@ -1,0 +1,136 @@
+﻿Analyzing frontend...                                           
+
+warning - Unused import: 'package:intl/date_symbol_data_local.dart' - lib\main.dart:8:8 - unused_import
+   info - 'dart:html' is deprecated and shouldn't be used. Use package:web and dart:js_interop instead - lib\main.dart:13:1 - deprecated_member_use
+   info - Don't use web-only libraries outside Flutter web plugins - lib\main.dart:13:1 - avoid_web_libraries_in_flutter
+warning - The declaration '_DashboardCard' isn't referenced - lib\main.dart:203:7 - unused_element
+warning - A value for optional parameter 'buttonText' isn't ever given - lib\main.dart:217:10 - unused_element_parameter
+warning - A value for optional parameter 'buttonColor' isn't ever given - lib\main.dart:218:10 - unused_element_parameter
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\main.dart:230:26 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\main.dart:261:41 - deprecated_member_use
+warning - A value for optional parameter 'key' isn't ever given - lib\main.dart:287:11 - unused_element_parameter
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\main.dart:309:29 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\main.dart:351:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\main.dart:364:45 - deprecated_member_use
+warning - The declaration '_CompactActivityCard' isn't referenced - lib\main.dart:394:7 - unused_element
+warning - A value for optional parameter 'key' isn't ever given - lib\main.dart:401:11 - unused_element_parameter
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\main.dart:413:29 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps - lib\main.dart:741:32 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\main.dart:745:30 - use_build_context_synchronously
+warning - The declaration '_getCategoryIcon' isn't referenced - lib\main.dart:784:12 - unused_element
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:926:19 - prefer_const_constructors
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - lib\main.dart:927:19 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:928:15 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:928:42 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:929:15 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:929:44 - prefer_const_constructors
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\main.dart:1006:60 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps - lib\main.dart:1186:32 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\main.dart:1189:25 - use_build_context_synchronously
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\main.dart:1336:17 - deprecated_member_use
+   info - 'groupValue' is deprecated and shouldn't be used. Use a RadioGroup ancestor to manage group value instead. This feature was deprecated after v3.32.0-0.0.pre - lib\main.dart:1353:21 - deprecated_member_use
+   info - 'onChanged' is deprecated and shouldn't be used. Use RadioGroup to handle value change instead. This feature was deprecated after v3.32.0-0.0.pre - lib\main.dart:1354:21 - deprecated_member_use
+   info - 'groupValue' is deprecated and shouldn't be used. Use a RadioGroup ancestor to manage group value instead. This feature was deprecated after v3.32.0-0.0.pre - lib\main.dart:1360:21 - deprecated_member_use
+   info - 'onChanged' is deprecated and shouldn't be used. Use RadioGroup to handle value change instead. This feature was deprecated after v3.32.0-0.0.pre - lib\main.dart:1361:21 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\main.dart:1369:17 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps - lib\main.dart:1503:32 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\main.dart:1507:30 - use_build_context_synchronously
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:1590:19 - prefer_const_constructors
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - lib\main.dart:1591:19 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:1592:15 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:1592:44 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:1593:15 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:1593:46 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:1597:25 - prefer_const_constructors
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\main.dart:1777:29 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\main.dart:1802:29 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps - lib\main.dart:1976:32 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\main.dart:1980:30 - use_build_context_synchronously
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\main.dart:2568:68 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\main.dart:2767:17 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\main.dart:2784:17 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps - lib\main.dart:2946:32 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\main.dart:2950:30 - use_build_context_synchronously
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\main.dart:2979:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\main.dart:2988:66 - deprecated_member_use
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:3023:19 - prefer_const_constructors
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - lib\main.dart:3027:19 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:3028:15 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:3028:44 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:3029:15 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:3029:46 - prefer_const_constructors
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\main.dart:3164:17 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\main.dart:3184:17 - deprecated_member_use
+   info - Use 'const' for final variables initialized to a constant value - lib\main.dart:3387:7 - prefer_const_declarations
+warning - The value of the local variable 'anchor' isn't used - lib\main.dart:3388:13 - unused_local_variable
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\main.dart:3413:48 - deprecated_member_use
+warning - The declaration '_ReportCard' isn't referenced - lib\main.dart:3475:7 - unused_element
+   info - Don't use 'BuildContext's across async gaps - lib\main.dart:3556:32 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\main.dart:3560:30 - use_build_context_synchronously
+   info - Use interpolation to compose strings and values - lib\main.dart:3730:108 - prefer_interpolation_to_compose_strings
+   info - Don't use 'BuildContext's across async gaps - lib\main.dart:3791:33 - use_build_context_synchronously
+   info - 'groupValue' is deprecated and shouldn't be used. Use a RadioGroup ancestor to manage group value instead. This feature was deprecated after v3.32.0-0.0.pre - lib\main.dart:3905:23 - deprecated_member_use
+   info - 'onChanged' is deprecated and shouldn't be used. Use RadioGroup to handle value change instead. This feature was deprecated after v3.32.0-0.0.pre - lib\main.dart:3906:23 - deprecated_member_use
+   info - 'groupValue' is deprecated and shouldn't be used. Use a RadioGroup ancestor to manage group value instead. This feature was deprecated after v3.32.0-0.0.pre - lib\main.dart:3913:23 - deprecated_member_use
+   info - 'onChanged' is deprecated and shouldn't be used. Use RadioGroup to handle value change instead. This feature was deprecated after v3.32.0-0.0.pre - lib\main.dart:3914:23 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps - lib\main.dart:4015:32 - use_build_context_synchronously
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\main.dart:4384:17 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\main.dart:4411:48 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\main.dart:4595:35 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\main.dart:4779:35 - use_build_context_synchronously
+   info - Empty catch block - lib\main.dart:4842:19 - empty_catches
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\main.dart:4971:17 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\main.dart:5011:28 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps - lib\main.dart:5088:35 - use_build_context_synchronously
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\main.dart:5294:17 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\main.dart:5308:17 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps - lib\main.dart:5403:32 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\main.dart:5404:25 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\main.dart:5407:30 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\main.dart:5429:46 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\main.dart:5659:33 - use_build_context_synchronously
+warning - The declaration '_decodePoints' isn't referenced - lib\main.dart:6008:17 - unused_element
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\main.dart:6126:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\main.dart:6128:66 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\main.dart:6296:17 - deprecated_member_use
+   info - 'groupValue' is deprecated and shouldn't be used. Use a RadioGroup ancestor to manage group value instead. This feature was deprecated after v3.32.0-0.0.pre - lib\main.dart:6305:42 - deprecated_member_use
+   info - 'onChanged' is deprecated and shouldn't be used. Use RadioGroup to handle value change instead. This feature was deprecated after v3.32.0-0.0.pre - lib\main.dart:6305:63 - deprecated_member_use
+   info - 'groupValue' is deprecated and shouldn't be used. Use a RadioGroup ancestor to manage group value instead. This feature was deprecated after v3.32.0-0.0.pre - lib\main.dart:6308:41 - deprecated_member_use
+   info - 'onChanged' is deprecated and shouldn't be used. Use RadioGroup to handle value change instead. This feature was deprecated after v3.32.0-0.0.pre - lib\main.dart:6308:62 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\main.dart:6315:17 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\main.dart:6528:19 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps - lib\main.dart:6588:33 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\main.dart:6631:31 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\main.dart:6662:35 - use_build_context_synchronously
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:6672:19 - prefer_const_constructors
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - lib\main.dart:6673:19 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:6674:15 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:6674:25 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:6675:15 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:6675:25 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:6676:15 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:6676:25 - prefer_const_constructors
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\main.dart:6991:43 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\main.dart:7007:44 - use_build_context_synchronously
+
+flutter : 112 issues 
+found. (ran in 29.2s)
+At line:1 char:1
++ flutter analyze 
+--no-pub > 
+analysis_full.txt 
+2>&1; cat 
+analysis_full. ...
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (112 issues fo   
+ und. (ran in 29.2s    
+):String) [], Remo    
+teException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
